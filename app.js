@@ -796,6 +796,9 @@
       showArticle(a);
     } else if (isOpen()) {
       hideModal();
+      // A link inside an article to a page section (e.g. #playbook): close, then go there.
+      const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth' }), 240);
     }
   });
 
