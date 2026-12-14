@@ -806,6 +806,282 @@
     "article": "toxic-lyrikali-kayole-kenya-rap-spotlight"
   }
 ]);
+  // ---- 7H Classroom: lessons from Move Like You're Signed, the 7H Artist Playbook ----
+  // One lesson per campaign day. `publishAt` (YYYY-MM-DD, Kampala time) keeps a lesson
+  // off the site, out of search and out of share previews until that day.
+  articles.push(...[
+    {
+      "id": 67,
+      "slug": "7h-playbook-before-you-start",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Before you start",
+      "excerpt": "Every week, talented artists in Kampala, Mbarara, Gulu, Jinja and Mbale record songs that deserve to be heard, and most of those songs disappear. Usually the song was fine. What…",
+      "date": "Jan 4, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-before-you-start.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Every week, talented artists in Kampala, Mbarara, Gulu, Jinja and Mbale record songs that deserve to be heard, and most of those songs disappear. Usually the song was fine. What was missing was everything around it: no plan, no consistent look, no one told it was coming, and no money set aside to keep pushing it.</p><h3>The moves</h3><ul><li>What &quot;moving like you&#x27;re signed&quot; means</li><li>How to use this book</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-04"
+    },
+    {
+      "id": 68,
+      "slug": "7h-playbook-build-a-brand-people-recognise",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Build a brand people recognise",
+      "excerpt": "Most fans decide whether to listen before they hear a note. They see a cover, a profile picture or a poster and make a judgement in a second. Your brand is what makes that second…",
+      "date": "Jan 7, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-build-a-brand-people-recognise.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Most fans decide whether to listen before they hear a note. They see a cover, a profile picture or a poster and make a judgement in a second. Your brand is what makes that second work for you.</p><h3>The moves</h3><ul><li>Spell your name one way, everywhere</li><li>Pick three colours and stop</li><li>Pick one font family</li><li>Make a cover template</li><li>Write a bio you can say in one breath</li><li>Use a profile picture that works like a poster</li></ul><blockquote>Most Ugandan artists rebrand with every single because a new designer does each cover. Give every designer the same brand kit (colours, fonts, template and two example covers) and ask them to work inside it.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Search your artist name on every app and fix the handles that don&#x27;t match</li><li>Choose your three colours and write down their codes</li><li>Choose your fonts</li><li>Write your one-line, three-sentence and one-paragraph bios</li><li>Make one cover template</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-07"
+    },
+    {
+      "id": 69,
+      "slug": "7h-playbook-be-the-artist-producers-want-back",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Be the artist producers want back",
+      "excerpt": "The music scene in Kampala is small. Producers, engineers and studio owners talk to each other. Before your songs build your name, your studio habits…",
+      "date": "Jan 11, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-be-the-artist-producers-want-back.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">The music scene in Kampala is small. Producers, engineers and studio owners talk to each other. Before your songs build your name, your studio habits do.</p><h3>The moves</h3><ul><li>Come with a brief</li><li>Arrive ready</li><li>Respect the clock</li><li>Build with one main producer</li><li>Agree the splits before you leave</li><li>Leave with your files</li></ul><blockquote>Many young artists lose songs because the files stay on a producer&#x27;s laptop that later crashes or gets stolen. Your files are your assets. Collect them every time.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Write a brief for your next song</li><li>Make or print a split sheet and use it at your next session</li><li>Collect the files for every song you&#x27;ve already released</li><li>Back up everything in two places</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-11"
+    },
+    {
+      "id": 70,
+      "slug": "7h-playbook-collaborations-and-features",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Collaborations and features",
+      "excerpt": "A good feature can put you in front of another artist's whole audience. A bad one can cost you money, time and friendships. Treat every collaboration like a small business…",
+      "date": "Jan 12, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-collaborations-and-features.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">A good feature can put you in front of another artist&#x27;s whole audience. A bad one can cost you money, time and friendships. Treat every collaboration like a small business deal.</p><h3>The moves</h3><ul><li>Send your music up, not only sideways</li><li>Make it easy to say yes</li><li>Agree the terms before recording</li><li>Get the approval and the files</li><li>Plan the promo together</li></ul><blockquote>&quot;We&#x27;ll sort it out later&quot; is how most collaboration fights in our industry start. The bigger the song gets, the more it matters that you sorted it out first.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>List five artists or producers slightly bigger than you that you&#x27;d love to work with</li><li>Write one short, polite pitch message and send it to two of them</li><li>Prepare a one-page feature agreement you can reuse</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-12"
+    },
+    {
+      "id": 71,
+      "slug": "7h-playbook-the-release-rollout",
+      "category": "Industry Insights",
+      "title": "7H Classroom: The release rollout",
+      "excerpt": "Most songs don't flop. They're dropped instead of released. A drop is uploading a song and posting \"new music out now\". A release is a plan that starts a month before release day…",
+      "date": "Jan 14, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-the-release-rollout.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Most songs don&#x27;t flop. They&#x27;re dropped instead of released. A drop is uploading a song and posting &quot;new music out now&quot;. A release is a plan that starts a month before release day and carries on for weeks after it.</p><h3>The moves</h3><ul><li>Choose the date first</li><li>Four weeks before: lock it in</li><li>Three weeks before: radio and DJ pack</li><li>Two weeks before: listening party</li><li>One week before: announce it</li><li>Release day</li><li>The six weeks after</li></ul><blockquote>Releasing one strong single every six to eight weeks, with a full rollout each time, will grow you faster than dropping five songs in a month and hoping one sticks.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Pick your next release date</li><li>Count back four weeks and put every step in your calendar</li><li>Start your radio and DJ pack folder</li><li>Write your seven teaser captions now</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-14"
+    },
+    {
+      "id": 72,
+      "slug": "7h-playbook-your-look-on-a-real-budget",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Your look on a real budget",
+      "excerpt": "Your image tells people what kind of artist you are before you open your mouth. The good news: a strong look comes from consistency and detail, not from expensive…",
+      "date": "Jan 16, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-your-look-on-a-real-budget.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Your image tells people what kind of artist you are before you open your mouth. The good news: a strong look comes from consistency and detail, not from expensive clothes.</p><h3>The moves</h3><ul><li>Have one signature piece</li><li>Let where you&#x27;re from show</li><li>Book a real photo shoot every three months</li><li>Plan the outfit before the shoot</li><li>Clean beats expensive</li></ul><blockquote>&quot;Dress like you&#x27;re paid&quot; doesn&#x27;t mean taking a loan for drip. If you can&#x27;t afford it, you can&#x27;t afford it. Many stylists and designers in Kampala will lend or gift pieces in exchange for credit and tags. Ask politely and always tag them.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Choose your signature piece</li><li>Collect five photos of looks you like and find what they have in common</li><li>Book or plan your next photo shoot</li><li>Clean, iron and fix the clothes you already have</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-16"
+    },
+    {
+      "id": 73,
+      "slug": "7h-playbook-short-video-and-social-media",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Short video and social media",
+      "excerpt": "Short video is the new radio. TikTok, Instagram Reels and YouTube Shorts are where most new fans will discover you. The rules are simple; following them every week is the hard…",
+      "date": "Jan 18, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-short-video-and-social-media.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Short video is the new radio. TikTok, Instagram Reels and YouTube Shorts are where most new fans will discover you. The rules are simple; following them every week is the hard part.</p><h3>The moves</h3><ul><li>Hook in the first second</li><li>Film the process, not just the finish</li><li>Talk like home</li><li>Post on a schedule</li><li>Reply to every comment while you&#x27;re small</li><li>Count what matters</li><li>Ideas when you&#x27;re stuck</li></ul><h3>Do this this week</h3><ul><li>Choose three posting days and one time</li><li>Film three clips that start with your best line</li><li>Reply to every comment from the last week</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-18"
+    },
+    {
+      "id": 74,
+      "slug": "7h-playbook-visuals-and-your-press-kit",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Visuals and your press kit",
+      "excerpt": "When a promoter, journalist or brand wants to work with you, the first thing they ask for is your press kit, often called an EPK (electronic press kit). Artists who can send one…",
+      "date": "Jan 19, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-visuals-and-your-press-kit.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">When a promoter, journalist or brand wants to work with you, the first thing they ask for is your press kit, often called an EPK (electronic press kit). Artists who can send one in five minutes look professional. Artists who have to &quot;get back to you&quot; lose the opportunity.</p><h3>The moves</h3><ul><li>What goes in your press kit</li><li>Visuals for every release</li></ul><blockquote>A lot of money gets spent on videos for songs nobody has heard yet. Test songs with short clips first, then invest in the one fans are already choosing.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Create your press kit folder</li><li>Put in your bios, best photos and best three links</li><li>Add the link to your profile bio</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-19"
+    },
+    {
+      "id": 75,
+      "slug": "7h-playbook-build-a-real-fan-community",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Build a real fan community",
+      "excerpt": "Followers can disappear when an app changes. Fans who know you, whose numbers you have and who feel part of your journey stay with you for…",
+      "date": "Jan 20, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-build-a-real-fan-community.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Followers can disappear when an app changes. Fans who know you, whose numbers you have and who feel part of your journey stay with you for years.</p><h3>The moves</h3><ul><li>Find your first 50</li><li>Give them a home</li><li>Make them feel like insiders</li><li>Meet them offline</li><li>Grow from the inside out</li></ul><blockquote>An artist with 2,000 followers who all show up is worth more to a promoter than an artist with 50,000 followers who never buy a ticket.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Write down the names of your first 20 real fans</li><li>Create your WhatsApp broadcast list or channel</li><li>Send them a personal thank-you message</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-20"
+    },
+    {
+      "id": 76,
+      "slug": "7h-playbook-the-money-side-nobody-teaches",
+      "category": "Industry Insights",
+      "title": "7H Classroom: The money side nobody teaches",
+      "excerpt": "Talent gets you into the room. Paperwork keeps the money coming. Many talented Ugandan artists have had hit songs and still earned very little because nobody explained this part.…",
+      "date": "Jan 21, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-the-money-side-nobody-teaches.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Talent gets you into the room. Paperwork keeps the money coming. Many talented Ugandan artists have had hit songs and still earned very little because nobody explained this part. This chapter is general guidance, not legal advice.</p><h3>The moves</h3><ul><li>Every song has two sides</li><li>Register your songs</li><li>Get it in writing</li><li>Own your distribution</li><li>Take show money upfront</li><li>Pay your next release first</li><li>Keep simple records</li></ul><blockquote>The best time to sort your paperwork is before you have a hit. Once there&#x27;s money on the table, everyone remembers the deal differently.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>List every song you&#x27;ve released, who wrote it, who produced it and who owns the master</li><li>Check that your distributor account is in your own name</li><li>Look up how to register with URSB and UPRS</li><li>Open a separate wallet or account just for your music money</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-21"
+    },
+    {
+      "id": 77,
+      "slug": "7h-playbook-radio-djs-and-playlists",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Radio, DJs and playlists",
+      "excerpt": "In Uganda, radio, club DJs and street DJs still decide a lot of what the country hears. Streaming playlists are growing fast. You need…",
+      "date": "Jan 23, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-radio-djs-and-playlists.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">In Uganda, radio, club DJs and street DJs still decide a lot of what the country hears. Streaming playlists are growing fast. You need both.</p><h3>The moves</h3><ul><li>Build your list</li><li>Make DJs&#x27; lives easy</li><li>Be personal and polite</li><li>Show up</li><li>Pitch to playlists</li><li>Never pay for fake streams</li></ul><blockquote>Many presenters receive hundreds of songs every week. A clear subject line, a clean file and a short, respectful message already put you ahead of most artists.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Start your list of 20 DJs, presenters and curators</li><li>Rename your files properly: Artist - Title (Clean) - BPM</li><li>Go to one event and introduce yourself to one DJ</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-23"
+    },
+    {
+      "id": 78,
+      "slug": "7h-playbook-your-first-real-show",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Your first real show",
+      "excerpt": "Ten minutes on stage can win you more fans than ten months online. Promoters book artists who perform well and bring people. This chapter is about being…",
+      "date": "Jan 25, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-your-first-real-show.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">Ten minutes on stage can win you more fans than ten months online. Promoters book artists who perform well and bring people. This chapter is about being both.</p><h3>The moves</h3><ul><li>Keep the setlist short and strong</li><li>Own the soundcheck</li><li>Bring your people</li><li>Film everything</li><li>Close it like a professional</li><li>Booking basics</li></ul><blockquote>Many artists start by performing for free to get exposure. That can be worth it early on, but set a limit. Know which free shows actually grow you and stop doing the rest.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Choose your three strongest songs and rehearse them as a set</li><li>Label your instrumental files in set order</li><li>Write your booking terms on one page</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-25"
+    },
+    {
+      "id": 79,
+      "slug": "7h-playbook-play-the-long-game",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Play the long game",
+      "excerpt": "The industry rewards the artists who are still here in year three. Most people quit right before their work starts to pay off. This chapter is about…",
+      "date": "Jan 28, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-play-the-long-game.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">The industry rewards the artists who are still here in year three. Most people quit right before their work starts to pay off. This chapter is about lasting.</p><h3>The moves</h3><ul><li>Walk in like you belong</li><li>Know your next three moves</li><li>Study the greats</li><li>Do small things every day</li><li>Protect your mind and body</li><li>Mute the doubters, keep the critics</li><li>Give it time</li></ul><blockquote>Many of the artists who look like overnight successes had already been working for years. You only noticed them when it started working.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Write your 20-second introduction and practise it</li><li>Write your next three moves where you&#x27;ll see them every day</li><li>Choose three daily habits and track them for 30 days</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-28"
+    },
+    {
+      "id": 80,
+      "slug": "7h-playbook-managers-labels-and-deals",
+      "category": "Industry Insights",
+      "title": "7H Classroom: Managers, labels and deals",
+      "excerpt": "At some point someone will offer to \"take you to the next level\". Some of those offers will be real. Some will be traps. Knowing the basics helps you tell the…",
+      "date": "Jan 29, 2027",
+      "readTime": "4 min read",
+      "img": "images/playbook/7h-playbook-managers-labels-and-deals.jpg",
+      "imgPos": "center",
+      "imgCaption": "7H Artist Playbook",
+      "author": {
+        "name": "7H Music Group",
+        "role": "7H Classroom",
+        "avatar": "images/brand/7h-avatar.svg"
+      },
+      "body": "<p class=\"lead\">At some point someone will offer to &quot;take you to the next level&quot;. Some of those offers will be real. Some will be traps. Knowing the basics helps you tell the difference.</p><h3>The moves</h3><ul><li>Do you need a manager yet?</li><li>Common types of deals</li><li>Questions to ask before signing anything</li><li>Red flags</li></ul><blockquote>A good partner will be happy for you to take the contract to a lawyer. Anyone who says &quot;you don&#x27;t need a lawyer, trust me&quot; is giving you your answer.<cite>7H Music Group</cite></blockquote><h3>Do this this week</h3><ul><li>Write down what you&#x27;d want from a manager or label, and what you&#x27;d offer</li><li>Find a lawyer who understands music, before you need one</li><li>Make sure you alone hold the passwords to your accounts</li></ul><div class=\"factbox\"><div class=\"factbox-title\">Get the full chapter</div><p>This lesson comes from <strong>Move Like You're Signed: The 7H Artist Playbook</strong>, a practical guide for Ugandan artists with 13 chapters and ready-to-use templates. <a href=\"#playbook\">Download the free sample</a> or get the full book from 7H Music Group.</p></div><p class=\"note\">General guidance from 7H Music Group, not legal or financial advice.</p>",
+      "publishAt": "2027-01-29"
+    }
+  ]);
+
+  // Hide anything scheduled for a later day (see `publishAt` above).
+  var kampalaToday = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+  articles = articles.filter(function (a) { return !a.publishAt || a.publishAt <= kampalaToday; });
+
   [56, 2, 4, 6].forEach(id => { articles.find(a => a.id === id).coverFit = 'contain'; });
 
   return { BASE: BASE, LABEL: LABEL, artists: artists, freshFinds: freshFinds, releases: releases, weeklyPicks: weeklyPicks, articles: articles, events: events, categories: categories };
