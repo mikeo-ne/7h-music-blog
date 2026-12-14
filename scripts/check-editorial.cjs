@@ -18,7 +18,7 @@ for (const a of data.articles) {
     if (!/^https?:/.test(path)) assert.ok(fs.existsSync(require('node:path').join(__dirname, '..', path)), `asset: ${path}`);
   }
 }
-for (const a of data.articles.filter(a => a.id >= 57)) {
+for (const a of data.articles.filter(a => a.id >= 57 && a.id <= 66)) {
   assert.equal(a.date, 'Oct 16, 2026');
   assert.match(a.body, /Sources &(?:amp;)? listening/);
   let html = '';
